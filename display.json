@@ -1,0 +1,10 @@
+{
+  "name": "RGB Parade Waveform Monitor",
+  "icon": "\ud83d\udcca",
+  "group": "Test & Measurement",
+  "subGroup": "Video Scopes",
+  "description": "Component RGB parade waveform monitor calibrated in IRE (0-100 IRE) for individual Red, Green, and Blue channel balance.",
+  "app": "APK:Softapps/TEST/TEST.VIDEO.RgbParade/index.html",
+  "topic": "APK.audio/Test/RgbParade",
+  "autostart": false
+}
